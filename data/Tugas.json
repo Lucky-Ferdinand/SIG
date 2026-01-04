@@ -1,0 +1,1404 @@
+{
+  "type": "FeatureCollection",
+  "name": "Data_Sampah_Pekanbaru_GeoJSON",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Lokomotif No.48a, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.465043,
+          0.530119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl.Tengku Zainal Abidin, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.464463,
+          0.530213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl.Tengku Zainal Abidin, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.461638,
+          0.529497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Kuantan li Gg. Paluh No.99, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.46168,
+          0.52906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Sisingamangaraja No.208, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 5.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.460729,
+          0.528098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Sisingamangaraja No.157, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 7.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.459141,
+          0.528313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Sungai Kampar, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.458481,
+          0.535452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl.Tengku Zainal Abidin No.1a, Rintis",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.455313,
+          0.533512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl.Tengku Zainal Abidin No.1a, Rintis",
+        "Jenis Sampah": "Campuran",
+        "Volume": 6.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.455316,
+          0.533515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Hasanuddin No.97, Rintis",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.454961,
+          0.533476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Teuku Umar No.103, Rintis",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.454215,
+          0.532223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Dr. Sutomo No.60, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.456388,
+          0.532103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Kampar No.80, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.461466,
+          0.533337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Gg. Kampar Vii No.99, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.462274,
+          0.53344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Kuantan V No.22, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.462332,
+          0.536323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Kuantan V No.22a, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.462314,
+          0.536662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Sungai Rokan No. 7 & 8, Rt.004/rw.004, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 6.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.462216,
+          0.537259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Lokomotif No.61l, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.462258,
+          0.538198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Gfq7+m8v, Tanjung Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.463196,
+          0.538947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Sumber Sari No.7-b, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.463821,
+          0.540292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Sd Santa Tarcisius, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.460018,
+          0.54141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Gfv5+mv7, Jl Tanjung Datuk, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.459686,
+          0.544216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Tanjung Datuk No.268c, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 11.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.459708,
+          0.544607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Seberang Smp Witama Nasional Plus, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.46011,
+          0.548326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Tanjung Datuk No.348, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.460973,
+          0.550701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Tanjung Datuk No.335, Tj. Rhu",
+        "Jenis Sampah": "Organik",
+        "Volume": 9.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.460012,
+          0.548021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Tanjung Datuk No.178, Tj. Rhu",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.457269,
+          0.538279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "C, Jl. Gn. Klud Gg Gunung No.1, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.462536,
+          0.527622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Lima Puluh",
+        "Jalan": "Jl. Gn. Kelud No.215, Sekip",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.464459,
+          0.52754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Satria No.4m, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.478942,
+          0.5308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah, Rehosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.489279,
+          0.513568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Satria No.100a, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 4.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.478443,
+          0.530941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Mawar Indah No.2, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.489837,
+          0.49518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Imam Munandar No.410, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.49833,
+          0.495317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Cendana 2, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.490853,
+          0.495272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Lintas Sumatera, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 5.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.492146,
+          0.495405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Lintas Sumatera, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.494311,
+          0.495584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Harapan Raya, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 6.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.49352,
+          0.495525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Harapan Raya, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.491269,
+          0.495312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah No.83, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.471927,
+          0.52653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah Ujung No.158, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.474527,
+          0.52455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.480498,
+          0.522619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah No.321, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.484838,
+          0.517176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah No.218, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.485423,
+          0.516647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah No.ujung, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.486539,
+          0.515795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah (depan Kantor Perindustrian), Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.487468,
+          0.515186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah No.199, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.487986,
+          0.514812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah, Rejosari",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.489548,
+          0.513487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.490377,
+          0.512946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah No.ujung, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.491346,
+          0.511705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah Jl. Sumatra No.simoang, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.491651,
+          0.510987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah No.kelurahan, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.492016,
+          0.510513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 4.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.493101,
+          0.509509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.497348,
+          0.507249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hangtuah, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.509172,
+          0.505413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.509123,
+          0.502742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Lintas Sumatera, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.51092,
+          0.500002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Lintas Sumatera, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.511756,
+          0.498756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Sempurna, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.512048,
+          0.497997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Cendana 2, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.490666,
+          0.495248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Cendana 2, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.490832,
+          0.495272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Lintas Sumatera, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.495398,
+          0.495398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Alam Mayang Jl. Singgalang No.samping, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.501714,
+          0.495206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Imam Munandar, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.499313,
+          0.495941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jln Harapan Raya",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.498207,
+          0.495083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Singgalang, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.502483,
+          0.492844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Singgalang, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.502324,
+          0.493183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Barau Barau, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.498209,
+          0.49508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Imam Munandar, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.49556,
+          0.495182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Sepakat No.14",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.507018,
+          0.48346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Singgalang, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.501661,
+          0.495882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Sepakat, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.50824,
+          0.498217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Singgalang",
+        "Jenis Sampah": "Campuran",
+        "Volume": 5.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.504085,
+          0.488764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Singgalang",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.503586,
+          0.489846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Singgalang",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.503411,
+          0.491018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Sepakat, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.508742,
+          0.481259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Singgalang, Tengkerang Tim",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.502481,
+          0.492849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Kebun Ah25 No.308, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.516093,
+          0.490892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Lintas Sumatera",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.512895,
+          0.494995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Sekuntum",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.503481,
+          0.50259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hang Tuah",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.512082,
+          0.497673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hang Tuah, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.513286,
+          0.493795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Asian Highway No.25, Bencah Lengsung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.519277,
+          0.487273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hang Tuah",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.509102,
+          0.504438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Sekuntum, Bencah Lesung",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.502544,
+          0.499255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Sekuntum",
+        "Jenis Sampah": "Campuran",
+        "Volume": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.501934,
+          0.497857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Kecamatan": "Tenayan Raya",
+        "Jalan": "Jl. Hang Tuah",
+        "Jenis Sampah": "Campuran",
+        "Volume": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.512564,
+          0.49619
+        ]
+      }
+    }
+  ]
+}
